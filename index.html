@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>貪吃蛇遊戲</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>貪吃蛇遊戲</h1>
+      <p class="hint">方向鍵或 WASD 控制移動，空白鍵可暫停 / 繼續。</p>
+      <section class="hud">
+        <span>分數：<strong id="score">0</strong></span>
+        <span>最高分：<strong id="high-score">0</strong></span>
+      </section>
+      <canvas id="game" width="420" height="420" aria-label="snake-game"></canvas>
+      <section class="controls">
+        <button id="restart" type="button">重新開始</button>
+      </section>
+      <p id="status" class="status" role="status" aria-live="polite">按下任意方向鍵開始</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
